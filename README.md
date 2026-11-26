@@ -51,6 +51,12 @@ The repository is organized into the following task folders:
 - **Key Features**: Overcomes optical smog/fog limitations using Sentinel-1 C-band radar backscatter; leverages Google Earth Engine for environmental compliance monitoring during winter smog shutdown orders.
 - **Key Files**: `kilnpulse_abstract_intro.pdf`, `README.md`
 
+### [Lab 10: Comparing Six Regression Algorithms](lab%20assignment%203%20-%20task%2010)
+- **Dataset**: The scikit-learn Diabetes dataset contains 442 records. This lab uses scaled BMI to predict disease progression one year after baseline.
+- **Focus**: Compare Linear Regression, Decision Tree, Random Forest, MLP, XGBoost, and KNN on the same held-out test split using MAE, MSE, RMSE, and R².
+- **Results**: XGBoost had the lowest test RMSE (62.97), and KNN had the lowest test MAE (50.65).
+- **Key Files**: [Executed notebook](lab%20assignment%203%20-%20task%2010/Six_Regression_Algorithms_Executed.ipynb), [lab README](lab%20assignment%203%20-%20task%2010/README.md), [metrics CSV](lab%20assignment%203%20-%20task%2010/six_regression_metrics.csv).
+
 ### [Lab 12: CNN Feature Visualization & Parameter Audit](lab%2012%20-%20cnn%20visualization)
 - **Input**: Grayscale photograph of the Treasury at Petra, embedded in the notebook.
 - **Focus**: Five spatial filters compared across raw convolution, ReLU, max pooling and average pooling, with measured examples from the feature maps.
