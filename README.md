@@ -51,5 +51,11 @@ The repository is organized into the following task folders:
 - **Key Features**: Overcomes optical smog/fog limitations using Sentinel-1 C-band radar backscatter; leverages Google Earth Engine for environmental compliance monitoring during winter smog shutdown orders.
 - **Key Files**: `kilnpulse_abstract_intro.pdf`, `README.md`
 
+### [Lab 12: CNN Feature Visualization & Parameter Audit](lab%2012%20-%20cnn%20visualization)
+- **Input**: Grayscale photograph of the Treasury at Petra, embedded in the notebook.
+- **Focus**: Five spatial filters compared across raw convolution, ReLU, max pooling and average pooling, with measured examples from the feature maps.
+- **Results**: Manual parameter counts match Keras for both CNNs (710 and 1,750).
+- **Key Files**: [Executed notebook](lab%2012%20-%20cnn%20visualization/Lab_12_CNN_Feature_Visualization.ipynb), [lab README](lab%2012%20-%20cnn%20visualization/README.md).
+
 ---
 *Author: Adeel Asghar*
