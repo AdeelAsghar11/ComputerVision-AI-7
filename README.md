@@ -63,5 +63,12 @@ The repository is organized into the following task folders:
 - **Results**: Manual parameter counts match Keras for both CNNs (710 and 1,750).
 - **Key Files**: [Executed notebook](lab%2012%20-%20cnn%20visualization/Lab_12_CNN_Feature_Visualization.ipynb), [lab README](lab%2012%20-%20cnn%20visualization/README.md).
 
+### [Lab 13: Vision Transformer vs. CNN](lab%2013)
+
+- **Dataset**: A balanced CIFAR-10 subset with 2,000 training images and 500 test images across four classes.
+- **Focus**: Train a three-layer CNN and a Mini-ViT for 10 epochs and compare accuracy on original and patch-shuffled test images.
+- **Results**: CNN accuracy fell from 69.20% to 46.80%, and Mini-ViT accuracy fell from 61.20% to 55.40%.
+- **Key Files**: [Executed notebook](lab%2013/Lab%2013%20-%20Part%20A.ipynb), [lab README](lab%2013/README.md).
+
 ---
 *Author: Adeel Asghar*
